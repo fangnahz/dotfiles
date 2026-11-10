@@ -559,7 +559,7 @@ label = "Shut Down"
 
 [comboMode.bindings.destination.bindings.destination]
 type = "url"
-url = { relative = "raycast://extensions/raycast/system/shut-down" }
+url = { relative = "raycast://extensions/raycast/system-actions/shut-down" }
 
 [[comboMode.bindings.destination.bindings]]
 iconPath = "lock"
@@ -568,7 +568,7 @@ label = "lock-screen"
 
 [comboMode.bindings.destination.bindings.destination]
 type = "url"
-url = { relative = "raycast://extensions/raycast/system/lock-screen" }
+url = { relative = "raycast://extensions/raycast/system-actions/lock-screen" }
 
 [[comboMode.bindings.destination.bindings]]
 iconPath = "restart"
@@ -577,7 +577,7 @@ label = "restart"
 
 [comboMode.bindings.destination.bindings.destination]
 type = "url"
-url = { relative = "raycast://extensions/raycast/system/restart" }
+url = { relative = "raycast://extensions/raycast/system-actions/restart" }
 
 [[comboMode.bindings.destination.bindings]]
 iconPath = "powersleep"
@@ -586,7 +586,7 @@ label = "sleep"
 
 [comboMode.bindings.destination.bindings.destination]
 type = "url"
-url = { relative = "raycast://extensions/raycast/system/sleep" }
+url = { relative = "raycast://extensions/raycast/system-actions/sleep" }
 
 [hotkeys]
 custom = []
