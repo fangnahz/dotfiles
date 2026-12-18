@@ -1,0 +1,5 @@
+.backups/
+.install-*
+omniwm-config.d.luau
+shell/*
+!shell/shell.luau

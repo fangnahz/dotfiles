@@ -1,5 +1,7 @@
 # Tuna Combo Mode
 
+窗口管理由 [OmniWM](../omniwm/README.md) 负责。Tuna 使用 Caps Lock 作为 Hyper，Hyper + 空格进入 Combo，保留截图、搜索、系统操作和彩蛋共 13 个动作。
+
 配置位置：`~/dotfiles/.config/tuna/config.toml`，通过 `~/.config/tuna` 软链接供 Tuna 使用。
 
 修改后，在 Tuna → General → Configuration 点击 **Reload from Disk**，或运行：
@@ -12,7 +14,6 @@ open 'tuna://config/reload'
 
 - **Raycast**：找到对应命令，在 Actions 中选择 **Copy Deep Link**，替换该绑定的 `destination.url.relative`。直接使用 `raycast://...`，无需套上 `tuna://run` 或重复编码。
 - **系统应用**：使用应用的实际路径，例如 `subjectIdentifiers = ["path:/System/Applications/System Settings.app"]`，配合 `actionIdentifier = "tuna.common-actions/open"`。
-- **AeroSpace**：修改 `subjectIdentifiers` 中的 `text:/opt/homebrew/bin/aerospace ...` 命令；动作固定为 `tuna.common-actions/run-text-as-shell-command`。这是 Tuna 保存的内部命令，不需要 Raycast deep link，也不需要打开 **Allow shell commands from tuna:// links**。换机器时用 `command -v aerospace` 检查路径。
 
 外部链接示例（按所在层级保留 TOML 表名前缀）：
 
@@ -47,7 +48,6 @@ Tuna 日志确认旧配置迁移丢弃了全部 35 个动作，留下空分组�
 - 从 Tuna 实际按 `s e` 和 `s s`，分别打开 Emoji 和 SF Symbols；再次按 `s e` 不再出现确认框。
 - Zen 书签、浏览器书签、窗口切换链接实际打开并加载列表。
 - 两种截图命令实际启动系统截图进程，测试未选择截图区域；截图文件保存和剪贴板写入未作端到端验证。
-- 22 个 AeroSpace 动作的可执行文件、涉及的 7 类子命令及运行中的服务已检查；没有逐项移动或重排用户窗口。
 - 锁屏新链接已实际解析到 **Request to run Lock Screen**，随后取消。关机、锁屏、重启、睡眠均未实际执行；四项命令标题及新链接生成规则已与本机 Raycast 程序核对。这些系统操作首次从 Tuna 触发时仍可能要求确认。
 - 彩蛋 `raycast://confetti` 的兼容路由仍存在于本机 Raycast，未实际触发。
 
